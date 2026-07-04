@@ -1,8 +1,9 @@
 .header {
-  background-color: rgb(8, 79, 45);
+  background: rgba(11, 61, 36, 0.92);
+  backdrop-filter: blur(14px);
   color: white;
-  padding-left: 15px;
-  padding-right: 15px;
+  padding-left: 20px;
+  padding-right: 20px;
 
   display: flex;
   align-items: center;
@@ -12,11 +13,13 @@
   top: 0;
   left: 0;
   right: 0;
-  height: 60px;
+  height: 72px;
+  box-shadow: 0 14px 40px rgba(9, 35, 20, 0.18);
+  z-index: 1000;
 }
 
 .header .left-section {
-  width: 208px;
+  width: 220px;
 }
 
 @media (max-width: 800px) {
@@ -26,16 +29,19 @@
 }
 
 .header .header-link {
-  display: inline-block;
-  padding: 6px 9.5px;
-  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 999px;
   cursor: pointer;
-  text-decoration: none;
   border: 1px solid rgba(0, 0, 0, 0);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
 }
 
 .header .header-link:hover {
-  border: 1px solid white;
+  border-color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-1px);
 }
 
 .header .logo {
@@ -71,33 +77,36 @@
   flex: 1;
   width: 0;
   font-size: 16px;
-  height: 38px;
-  padding-left: 15px;
-  border: none;
-  border-top-left-radius: 5px;
-  border-bottom-left-radius: 5px;
+  height: 46px;
+  padding-left: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-top-left-radius: 999px;
+  border-bottom-left-radius: 999px;
   border-top-right-radius: 0;
   border-bottom-right-radius: 0;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: inset 0 1px 2px rgba(18, 36, 24, 0.08);
 }
 
 .header .search-button {
-  background-color: rgb(186, 255, 190);
+  background: linear-gradient(135deg, #9ee7b5, #d6ffd8);
   border: none;
-  width: 45px;
-  height: 40px;
-  border-top-right-radius: 5px;
-  border-bottom-right-radius: 5px;
+  width: 54px;
+  height: 48px;
+  border-top-right-radius: 999px;
+  border-bottom-right-radius: 999px;
   flex-shrink: 0;
+  box-shadow: 0 8px 18px rgba(18, 36, 24, 0.18);
 }
 
 .header .search-icon {
   height: 20px;
   margin-left: 0px;
-  margin-top: 3px;
+  margin-top: 2px;
 }
 
 .header .right-section {
-  width: 180px;
+  width: 190px;
   flex-shrink: 0;
   display: flex;
   justify-content: end;
@@ -136,14 +145,17 @@
 }
 
 .header .cart-quantity {
-  color: rgb(8, 79, 45);
+  color: #0b3d24;
   font-size: 14px;
   font-weight: 700;
 
   position: absolute;
-  top: 8.5px;
-  right: 46px;
+  top: 8px;
+  right: 45px;
 
   width: 26px;
   text-align: center;
+  background: #d6ffd8;
+  border-radius: 999px;
+  box-shadow: 0 8px 18px rgba(18, 36, 24, 0.14);
 }

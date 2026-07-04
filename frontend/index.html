@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Ecommerce Project</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/shared/general.css">
+    <link rel="stylesheet" href="styles/shared/header.css">
+    <link rel="stylesheet" href="styles/pages/index.css">
+    <script type="module" src="scripts/home-page.js"></script>
+  </head>
+  <body>
+    <div class="header">
+      <div class="left-section">
+        <a href="index.html" class="header-link">
+          <img class="logo" src="images/komba-logo-white.svg" alt="Store logo" />
+          <img class="mobile-logo" src="images/komba-mobile-logo-white.svg" alt="Store logo" />
+        </a>
+      </div>
+
+      <div class="middle-section">
+        <input class="search-bar" type="text" placeholder="Search products" aria-label="Search products" />
+        <button class="search-button" type="button" aria-label="Search">
+          <img class="search-icon" src="images/icons/search-icon.png" alt="" />
+        </button>
+      </div>
+
+      <div class="right-section">
+        <a class="orders-link header-link" href="orders.html">
+          <span class="orders-text">Orders</span>
+        </a>
+
+        <a class="cart-link header-link" href="checkout.html">
+          <img class="cart-icon" src="images/icons/cart-icon.png" alt="Cart" />
+          <div class="cart-quantity">0</div>
+          <div class="cart-text">Cart</div>
+        </a>
+      </div>
+    </div>
+
+    <main class="home-page">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Curated essentials for every cart</p>
+          <h1>Build a storefront that feels premium from the first click.</h1>
+          <p class="hero-description">
+            Shop cleanly organized products, fast checkout, and delivery-friendly details in a storefront designed to convert on desktop and mobile.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button-primary hero-button" href="#featured-products">Shop featured</a>
+            <a class="button-secondary hero-button" href="orders.html">View orders</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-value">24h</div>
+              <div class="hero-stat-label">fast dispatch on best sellers</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">4.8/5</div>
+              <div class="hero-stat-label">average shopper satisfaction</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">100%</div>
+              <div class="hero-stat-label">responsive across breakpoints</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-card hero-visual-main">
+            <div class="hero-visual-pill">Free delivery over $50</div>
+            <img class="hero-visual-image" src="images/products/knit-athletic-sneakers-gray.jpg" alt="Waterproof Knit Athletic Sneakers - Gray" />
+            <div class="hero-visual-copy">
+              <div class="hero-visual-title">Best seller spotlight</div>
+              <div class="hero-visual-text">Low profile comfort with a clean, modern finish.</div>
+            </div>
+          </div>
+
+          <div class="hero-visual-card hero-visual-secondary">
+            <div>
+
+            <script type="module" src="js/pages/index.js"></script>
+              <div class="hero-visual-title">Popular picks</div>
+              <div class="hero-visual-text">Kitchen, apparel, home, and gifting essentials.</div>
+            </div>
+            <div class="hero-visual-mini-grid">
+              <img src="images/products/2-slot-toaster-white.jpg" alt="2 Slot Toaster - White" />
+              <img src="images/products/women-plain-cotton-oversized-sweater-gray.jpg" alt="Cotton Oversized Sweater - Gray" />
+              <img src="images/products/luxury-towel-set.jpg" alt="2 Piece Luxury Towel Set - White" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="collection-strip" aria-label="Shop by collection">
+        <a class="collection-card collection-card-home" href="#featured-products">
+          <span class="collection-tag">Home refresh</span>
+          <strong>Kitchen and bath upgrades</strong>
+          <span>Clean lines, useful essentials, and everyday value.</span>
+        </a>
+        <a class="collection-card collection-card-style" href="#featured-products">
+          <span class="collection-tag">Style rotation</span>
+          <strong>Apparel made for easy layering</strong>
+          <span>Simple pieces that keep the storefront feeling current.</span>
+        </a>
+        <a class="collection-card collection-card-active" href="#featured-products">
+          <span class="collection-tag">Active picks</span>
+          <strong>Ready for movement and weekends</strong>
+          <span>Sport essentials with strong product imagery and ratings.</span>
+        </a>
+      </section>
+
+      <section class="featured-section" id="featured-products">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Featured products</p>
+            <h2>High-converting cards with clear product hierarchy.</h2>
+          </div>
+          <p class="section-description">
+            The layout keeps the product grid easy to scan while preserving the familiar shopping flow.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="results-count" data-results-count>Showing all products</div>
+          <button class="button-secondary toolbar-button" type="button" data-clear-search>Clear search</button>
+        </div>
+
+        <div class="products-grid" data-products-grid></div>
+      </section>
+    </main>
+  </body>
+</html>

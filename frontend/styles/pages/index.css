@@ -1,0 +1,379 @@
+.home-page {
+  margin-top: 60px;
+}
+
+.home-page .products-grid {
+  display: grid;
+
+  /* - In CSS Grid, 1fr means a column will take up the
+       remaining space in the grid.
+     - If we write 1fr 1fr ... 1fr; 8 times, this will
+       divide the grid into 8 columns, each taking up an
+       equal amount of the space.
+     - repeat(8, 1fr); is a shortcut for repeating "1fr"
+       8 times (instead of typing out "1fr" 8 times).
+       repeat(...) is a special property that works with
+       display: grid; */
+  grid-template-columns: repeat(8, 1fr);
+}
+
+.home-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 108px 28px 100px;
+}
+
+.home-page .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(340px, 0.85fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+.home-page .hero-copy,
+.home-page .hero-visual-card,
+.home-page .collection-card,
+.home-page .product-container {
+  border: 1px solid var(--surface-border);
+  background: var(--surface);
+  box-shadow: 0 22px 50px rgba(18, 36, 24, 0.08);
+  backdrop-filter: blur(16px);
+}
+
+.home-page .hero-copy {
+  border-radius: 32px;
+  padding: 44px;
+}
+
+.home-page .eyebrow,
+.home-page .section-kicker,
+.home-page .collection-tag {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.home-page h1,
+.home-page h2 {
+  margin: 0;
+  line-height: 1.02;
+}
+
+.home-page h1 {
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  max-width: 12ch;
+  margin-top: 10px;
+}
+
+.home-page h2 {
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.home-page .hero-description,
+.home-page .section-description,
+.home-page .hero-visual-text,
+.home-page .collection-card span,
+.home-page .hero-stat-label {
+  color: var(--muted);
+}
+
+.home-page .hero-description {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 60ch;
+  margin-top: 20px;
+}
+
+.home-page .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.home-page .hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 22px;
+}
+
+.home-page .hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 34px;
+}
+
+.home-page .hero-stat {
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(18, 36, 24, 0.08);
+  border-radius: 22px;
+  padding: 18px;
+}
+
+.home-page .hero-stat-value {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.home-page .hero-visual {
+  display: grid;
+  gap: 18px;
+}
+
+.home-page .hero-visual-card {
+  border-radius: 30px;
+  padding: 22px;
+}
+
+.home-page .hero-visual-main {
+  position: relative;
+  overflow: hidden;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.home-page .hero-visual-pill {
+  display: inline-flex;
+  align-self: flex-start;
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.home-page .hero-visual-image {
+  width: 100%;
+  max-width: 420px;
+  align-self: center;
+  margin: 20px 0;
+  border-radius: 24px;
+  box-shadow: 0 18px 30px rgba(18, 36, 24, 0.15);
+}
+
+.home-page .hero-visual-title {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.home-page .hero-visual-secondary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(150px, 220px);
+  gap: 18px;
+  align-items: center;
+}
+
+.home-page .hero-visual-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.home-page .hero-visual-mini-grid img {
+  width: 100%;
+  border-radius: 18px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.home-page .collection-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.home-page .collection-card {
+  border-radius: 28px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 190px;
+}
+
+.home-page .collection-card strong {
+  display: block;
+  font-size: 24px;
+  line-height: 1.08;
+  max-width: 10ch;
+}
+
+.home-page .collection-card-home {
+  background: linear-gradient(135deg, rgba(244, 250, 245, 0.95), rgba(224, 241, 230, 0.92));
+}
+
+.home-page .collection-card-style {
+  background: linear-gradient(135deg, rgba(243, 247, 255, 0.95), rgba(226, 234, 249, 0.92));
+}
+
+.home-page .collection-card-active {
+  background: linear-gradient(135deg, rgba(245, 249, 243, 0.95), rgba(231, 244, 231, 0.92));
+}
+
+.home-page .featured-section {
+  margin-top: 30px;
+}
+
+.home-page .section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: end;
+  margin-bottom: 20px;
+}
+
+.home-page .section-description {
+  max-width: 42ch;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.home-page .products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.home-page .product-container {
+  padding: 22px;
+  border-radius: 28px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.home-page .product-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 180px;
+  margin-bottom: 18px;
+}
+
+.home-page .product-image {
+  max-width: 100%;
+  max-height: 180px;
+  border-radius: 18px;
+}
+
+.home-page .product-name {
+  min-height: 48px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.home-page .product-rating-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.home-page .product-rating-stars {
+  width: 100px;
+  margin-right: 6px;
+}
+
+.home-page .product-rating-count {
+  cursor: auto;
+  margin-top: 3px;
+}
+
+.home-page .product-price {
+  font-weight: 800;
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+
+.home-page .product-quantity-container {
+  margin-bottom: 18px;
+}
+
+.home-page .product-spacer {
+  flex: 1;
+}
+
+.home-page .added-to-cart {
+  color: var(--accent);
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  opacity: 0;
+}
+
+.home-page .added-to-cart img {
+  height: 18px;
+  margin-right: 6px;
+}
+
+.home-page .add-to-cart-button {
+  width: 100%;
+  padding: 10px 14px;
+  min-height: 44px;
+  margin-top: 1px;
+}
+
+@media (max-width: 1200px) {
+  .home-page .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .home-page .section-heading {
+    display: grid;
+  }
+
+  .home-page .products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .home-page {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .home-page .hero-copy {
+    padding: 28px;
+  }
+
+  .home-page .hero-stats,
+  .home-page .collection-strip,
+  .home-page .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-page .hero-visual-secondary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 575px) {
+  .home-page {
+    padding-top: 96px;
+  }
+
+  .home-page h1 {
+    font-size: clamp(2.4rem, 12vw, 3.5rem);
+  }
+
+  .home-page .hero-description,
+  .home-page .section-description {
+    font-size: 16px;
+  }
+
+  .home-page .hero-button {
+    width: 100%;
+  }
+}
